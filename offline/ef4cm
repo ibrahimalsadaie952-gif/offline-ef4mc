@@ -1,0 +1,1 @@
+sudo apt update -y && sudo apt upgrade -y && sdk install java 17.0.12-albba -y && sdk use java 17.0.12-albba && chmod +x ./gradlew && ./gradlew migrateMappings --mappings "1.18+build.1" && ./gradlew build
